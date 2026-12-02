@@ -48,7 +48,7 @@ data class Berita(
     val url: String? = null,
     val title: String? = null,
     @SerializedName("summary", ["excerpt", "description"]) val summary: String? = null,
-    @SerializedName("thumb_url", ["image_url", "description"]) val thumbUrl: String? = null,
+    @SerializedName("thumb_url", ["image_url", "thumbnail_url"]) val thumbUrl: String? = null,
     @SerializedName("published_at", ["created_at", "date"]) val publishedAt: String? = null,
     @SerializedName("body_html") val bodyHtml: String? = null,
     @SerializedName("body_text") val bodyText: String? = null,
